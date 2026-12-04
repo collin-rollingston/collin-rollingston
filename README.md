@@ -32,7 +32,7 @@ I also build AI agents with Python, LangChain and RAG that connect to those appl
 
 ## Experience
 
-**AI Engineer** · Maximus Systems Uganda Limited · *2025 – 2026*
+**Software Engineer** · Maximus Systems Uganda Limited · *2025 – 2026*
 - Full-stack development of web applications, across the front end, back end and database
 - AI agent development
 
