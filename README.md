@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/collin-rollingston/collin-rollingston/main/assets/profile-banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/collin-rollingston/collin-rollingston/main/assets/profile-banner-light.svg">
-  <img src="https://raw.githubusercontent.com/collin-rollingston/collin-rollingston/main/assets/profile-banner-light.svg" alt="Diagram of a full-stack software flow from interface to APIs, data, and delivery." width="1200">
-</picture>
-
 <h1 align="center">Rwomushana Collin Rollingston</h1>
 
 <p align="center">
