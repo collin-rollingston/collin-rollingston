@@ -102,3 +102,7 @@ I'm a Software Engineering undergraduate at Makerere University with a strong in
 ### Certifications
 - 📜 **CS302: Software Engineering** · Saylor University (November 2026) · Grade: 82.26%
 - 📜 **Claude Code in Action** · Anthropic (November 2026)
+
+<p align="center">
+  <em>Always happy to talk about software systems, architectures and interesting engineering problems. Feel free to reach out!</em>
+</p>
