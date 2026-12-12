@@ -1,50 +1,58 @@
-<h1 align="center">Rwomushana Collin Rollingston</h1>
+# Hi, I'm Rwomushana Collin Rollingston 👋
 
-<p align="center">
-  <strong>Full-stack developer</strong><br>
-  Software Engineering student at Makerere University
-</p>
+### Software Engineering Undergraduate @ Makerere University · Software Engineer · AI Agent Development
 
-<p align="center">
-  My focus is building complete web applications, connecting the frontend, backend, data, and delivery into one working product.
-</p>
+📫 [collinrollinston597@gmail.com](mailto:collinrollinston597@gmail.com) · [GitHub](https://github.com/collin-rollingston) · [LinkedIn](https://www.linkedin.com/in/rwomushana-collin-rollingston-210b283b3/)
 
-<h2 align="center">Technology stack</h2>
+---
 
-<p align="center">
-  <strong>Languages</strong><br>
-  <img alt="TypeScript" height="24" src="https://img.shields.io/badge/TypeScript-27364A?style=flat&amp;logo=typescript&amp;logoColor=3178C6">
-  <img alt="JavaScript" height="24" src="https://img.shields.io/badge/JavaScript-27364A?style=flat&amp;logo=javascript&amp;logoColor=F7DF1E">
-  <img alt="Python" height="24" src="https://img.shields.io/badge/Python-27364A?style=flat&amp;logo=python&amp;logoColor=3776AB">
-</p>
+## 💫 Professional Summary
 
-<p align="center">
-  <strong>Frontend</strong><br>
-  <img alt="Next.js" height="24" src="https://img.shields.io/badge/Next.js-27364A?style=flat&amp;logo=nextdotjs&amp;logoColor=FFFFFF">
-  <img alt="React" height="24" src="https://img.shields.io/badge/React-27364A?style=flat&amp;logo=react&amp;logoColor=61DAFB">
-</p>
+Software Engineering undergraduate at Makerere University with a strong interest in solving problems through the design and development of software systems, from initial ideas to finished products. Currently expanding my knowledge in AI agent development and integration into software systems.
 
-<p align="center">
-  <strong>Backend and APIs</strong><br>
-  <img alt="Node.js" height="24" src="https://img.shields.io/badge/Node.js-27364A?style=flat&amp;logo=nodedotjs&amp;logoColor=5FA04E">
-  <img alt="FastAPI" height="24" src="https://img.shields.io/badge/FastAPI-27364A?style=flat&amp;logo=fastapi&amp;logoColor=009688">
-  <img alt="REST APIs" height="24" src="https://img.shields.io/badge/REST_APIs-27364A?style=flat">
-</p>
+- 💼 Software Engineer at Maximus Systems Uganda Limited (2025–2026), contributing to the architecture and development of software systems.
+- 🤖 Built and integrated AI agents into software systems.
 
-<p align="center">
-  <strong>Data</strong><br>
-  <img alt="PostgreSQL" height="24" src="https://img.shields.io/badge/PostgreSQL-27364A?style=flat&amp;logo=postgresql&amp;logoColor=4169E1">
-  <img alt="Redis" height="24" src="https://img.shields.io/badge/Redis-27364A?style=flat&amp;logo=redis&amp;logoColor=FF4438">
-</p>
+---
 
-<p align="center">
-  <strong>Delivery</strong><br>
-  <img alt="Docker" height="24" src="https://img.shields.io/badge/Docker-27364A?style=flat&amp;logo=docker&amp;logoColor=2496ED">
-  <img alt="CI/CD" height="24" src="https://img.shields.io/badge/CI%2FCD-27364A?style=flat">
-</p>
+## 🛠️ Technical skills
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rwomushana-collin-rollingston-210b283b3/">
-    <img alt="Connect with me on LinkedIn" height="28" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&amp;logo=linkedin&amp;logoColor=white">
-  </a>
-</p>
+### Languages
+`TypeScript` · `JavaScript` · `Python` · `SQL` · `HTML` · `CSS`
+
+### Frontend
+`React` · `Next.js` · `Tailwind CSS`
+
+### Backend & APIs
+`Node.js` · `FastAPI` · `REST API Design` · `GraphQL`
+
+### Databases
+`PostgreSQL` · `Redis`
+
+### Design & Modelling
+`UML (Unified Modeling Language)`
+
+### AI & LLMs
+`OpenAI API` · `Anthropic Claude API` · `Google Gemini API` · `LangChain` · `RAG` · `Model Context Protocol (MCP)` · `Agent Skills` · `ElevenLabs`
+
+### Cloud & DevOps
+`AWS` · `Google Cloud Platform (GCP)` · `Docker` · `CI/CD` · `Git`
+
+### Testing
+`Jest` · `pytest` · `Playwright (end-to-end)`
+
+### Ways of working
+`Agile / Scrum`
+
+---
+
+## 🎓 Education & Certifications
+
+### Education
+- 🎓 **Bachelor of Science in Software Engineering** · Makerere University, Kampala (2026–present)
+- 🎓 **Uganda Advanced Certificate of Education (UACE)** · Mengo Senior School, Kampala (2024–2025)
+  - 19 points: Physics (A), Chemistry (B), Mathematics (A)
+
+### Certifications
+- 📜 **CS302: Software Engineering** · Saylor University (November 2026) · Grade: 82.26%
+- 📜 **Claude Code in Action** · Anthropic (November 2026)
