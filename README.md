@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Rwomushana Collin Rollingston 👋</h1>
 
-<h3 align="center">Software Engineering Undergraduate @ Makerere University · Software Engineer · AI Agent Development</h3>
+<h3 align="center">Software Engineering Undergraduate @ Makerere University</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rwomushana-collin-rollingston-210b283b3/">
@@ -14,11 +14,12 @@
 
 ---
 
-## 💫 Professional Summary
+## 👨‍💻 About Me
 
-Software Engineering undergraduate at Makerere University with a strong interest in solving problems through the design and development of software systems, from initial ideas to finished products. Currently expanding my knowledge in AI agent development and integration into software systems.
+I'm a Software Engineering undergraduate at Makerere University who enjoys solving problems through software, from initial ideas to finished products. I'm currently expanding my knowledge of AI agent development and how to integrate agents into software systems.
 
-- 💼 Software Engineer at Maximus Systems Uganda Limited (2025–2026), contributing to the architecture and development of software systems.
+- 🎓 Software Engineering student at Makerere University.
+- ⚙️ Contributed to the architecture and development of several software systems at Maximus Systems Uganda Limited (2025–2026).
 - 🤖 Built and integrated AI agents into software systems.
 
 ---
