@@ -1,8 +1,16 @@
-# Hi, I'm Rwomushana Collin Rollingston 👋
+<h1 align="center">Hi, I'm Rwomushana Collin Rollingston 👋</h1>
 
-### Software Engineering Undergraduate @ Makerere University · Software Engineer · AI Agent Development
+<h3 align="center">Software Engineering Undergraduate @ Makerere University · Software Engineer · AI Agent Development</h3>
 
-📫 [collinrollinston597@gmail.com](mailto:collinrollinston597@gmail.com) · [GitHub](https://github.com/collin-rollingston) · [LinkedIn](https://www.linkedin.com/in/rwomushana-collin-rollingston-210b283b3/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/rwomushana-collin-rollingston-210b283b3/">
+    <img alt="LinkedIn" height="35" src="https://img.shields.io/badge/-LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white">
+  </a>
+  <a href="mailto:collinrollinston597@gmail.com">
+    <img alt="Email" height="35" src="https://img.shields.io/badge/-EMAIL-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white">
+  </a>
+  <img alt="Kampala, Uganda" height="35" src="https://img.shields.io/badge/-KAMPALA%2C_UGANDA-555555?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white">
+</p>
 
 ---
 
