@@ -18,9 +18,9 @@
 
 I'm a Software Engineering undergraduate at Makerere University with a strong interest in solving problems through the design and development of software systems, from initial ideas to finished products. Currently expanding knowledge in AI agent development and integration into software systems.
 
-- 🎓 Software Engineering student at Makerere University.
-- ⚙️ Contributed to the architecture and development of several software systems at Maximus Systems Uganda Limited (2025–2026).
-- 🤖 Built and integrated AI agents into software systems.
+- ⚡ Interested in architecting, designing, and developing software systems.
+- 🤖 AI enthusiast who enjoys learning how to build and integrate AI agents into software systems.
+- 💬 Ask me about architecting and designing software systems.
 
 ---
 
