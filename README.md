@@ -64,14 +64,9 @@ I'm a Software Engineering undergraduate at Makerere University with a strong in
 
 ### AI & LLMs
 <p>
-  <img alt="OpenAI API" height="24" src="https://img.shields.io/badge/OpenAI_API-412991?style=flat&amp;logo=openai&amp;logoColor=white">
-  <img alt="Anthropic Claude API" height="24" src="https://img.shields.io/badge/Anthropic_Claude_API-D4A27F?style=flat&amp;logo=anthropic&amp;logoColor=white">
-  <img alt="Google Gemini API" height="24" src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=flat&amp;logo=googlegemini&amp;logoColor=white">
-  <img alt="LangChain" height="24" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&amp;logo=langchain&amp;logoColor=white">
+  <img alt="Agent Skills" height="24" src="https://img.shields.io/badge/Agent_Skills-FF6F00?style=flat">
   <img alt="RAG" height="24" src="https://img.shields.io/badge/RAG-6A5ACD?style=flat">
   <img alt="Model Context Protocol (MCP)" height="24" src="https://img.shields.io/badge/Model_Context_Protocol_(MCP)-435B6A?style=flat">
-  <img alt="Agent Skills" height="24" src="https://img.shields.io/badge/Agent_Skills-FF6F00?style=flat">
-  <img alt="ElevenLabs" height="24" src="https://img.shields.io/badge/ElevenLabs-000000?style=flat&amp;logo=elevenlabs&amp;logoColor=white">
 </p>
 
 ### Cloud & DevOps
