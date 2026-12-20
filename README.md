@@ -62,6 +62,7 @@ I'm a Software Engineering undergraduate at Makerere University with a strong in
 
 ### Design & Modelling
 <p>
+  <img alt="MVC (Model–View–Controller)" height="24" src="https://img.shields.io/badge/MVC-5B5BD6?style=flat">
   <img alt="UML (Unified Modeling Language)" height="24" src="https://img.shields.io/badge/UML_Modeling-5B5BD6?style=flat">
 </p>
 
