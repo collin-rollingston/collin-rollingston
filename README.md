@@ -31,6 +31,7 @@ I'm a Software Engineering undergraduate at Makerere University with a strong in
   <img alt="TypeScript" height="24" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white">
   <img alt="JavaScript" height="24" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=111111">
   <img alt="Python" height="24" src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white">
+  <img alt="PHP" height="24" src="https://img.shields.io/badge/PHP-777BB4?style=flat&amp;logo=php&amp;logoColor=white">
   <img alt="SQL" height="24" src="https://img.shields.io/badge/SQL-4479A1?style=flat">
   <img alt="HTML" height="24" src="https://img.shields.io/badge/HTML-E34F26?style=flat&amp;logo=html5&amp;logoColor=white">
   <img alt="CSS" height="24" src="https://img.shields.io/badge/CSS-1572B6?style=flat&amp;logo=css3&amp;logoColor=white">
@@ -39,6 +40,7 @@ I'm a Software Engineering undergraduate at Makerere University with a strong in
 ### Frontend
 <p>
   <img alt="React" height="24" src="https://img.shields.io/badge/React-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB">
+  <img alt="React Native" height="24" src="https://img.shields.io/badge/React_Native-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB">
   <img alt="Next.js" height="24" src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white">
   <img alt="Tailwind CSS" height="24" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&amp;logo=tailwindcss&amp;logoColor=white">
 </p>
@@ -54,6 +56,7 @@ I'm a Software Engineering undergraduate at Makerere University with a strong in
 ### Databases
 <p>
   <img alt="PostgreSQL" height="24" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&amp;logo=postgresql&amp;logoColor=white">
+  <img alt="MariaDB" height="24" src="https://img.shields.io/badge/MariaDB-003545?style=flat&amp;logo=mariadb&amp;logoColor=white">
   <img alt="Redis" height="24" src="https://img.shields.io/badge/Redis-FF4438?style=flat&amp;logo=redis&amp;logoColor=white">
 </p>
 
